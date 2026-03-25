@@ -1,0 +1,100 @@
+/* src/pages/Calories.css */
+
+/* --- İSTATİSTİK IZGARASI --- */
+.calories-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.calories-stat-item {
+  background: var(--primary-bg); /* Bej zemin */
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s;
+}
+
+.calories-stat-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-color);
+}
+
+.calories-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.calories-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--accent-color); /* Kahve tonu */
+}
+
+.calories-value small {
+  font-size: 16px;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* --- LİSTE TASARIMI --- */
+/* Bu stiller FoodList componentinde kullanılıyor */
+.calories-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calories-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FFFFFF;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  /* Sol kenara kahve çizgi */
+  border-left: 4px solid var(--accent-color); 
+  transition: all 0.2s;
+}
+
+.calories-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.calories-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.calories-badge {
+  background: var(--primary-bg);
+  color: var(--accent-color);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 14px;
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+/* Mobil Uyum */
+@media (max-width: 600px) {
+  .calories-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

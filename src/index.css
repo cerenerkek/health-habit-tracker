@@ -1,0 +1,133 @@
+/* src/index.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  /* RENK PALETİ */
+  --primary-bg: #f9f8f7; /* Sayfa Arkaplanı (Bej) */
+  --card-bg: #ffffff; /* Kutu Arkaplanı (Beyaz) */
+  --accent-color: #d4af8f; /* Ana Renk (Kahve) */
+  --accent-gradient: linear-gradient(135deg, #d4af8f, #c39b7a);
+
+  --text-dark: #1f1b0f;
+  --text-light: #5a5550;
+  --border-color: #e8d5c4;
+
+  --shadow: 0 4px 20px rgba(31, 27, 15, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-dark);
+}
+
+/* --- ORTAK SAYFA DÜZENİ --- */
+.page-container {
+  min-height: 100vh;
+  padding: 32px 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- STANDART BAŞLIK (Health Tracker, Daily Habits vb.) --- */
+/* Bu başlık, renkli kutunun altında veya diğer sayfalarda en üstte durur */
+.page-header {
+  text-align: center;
+  margin-bottom: 32px;
+  margin-top: 16px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 550;
+  color: #5a5550;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: var(--text-light);
+  margin: 0;
+  font-weight: 500;
+}
+
+/* --- BEYAZ İÇERİK KUTULARI (Tüm sayfalar kullanacak) --- */
+.section-box {
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 32px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text-light);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* --- ORTAK BUTON VE INPUTLAR (Habits/Sleep formları için) --- */
+.form-inline {
+  display: flex;
+  gap: 16px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  align-items: center;
+}
+
+.input-field {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  color: var(--text-light);
+  color-scheme: light;
+}
+
+.submit-btn {
+  background: var(--accent-gradient);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 175, 143, 0.3);
+}
+
+/* --- MOBİL UYUMLULUK --- */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 20px 16px;
+  }
+  .section-box {
+    padding: 20px;
+  }
+  .page-header h1 {
+    font-size: 26px;
+  }
+  .form-inline {
+    flex-direction: column;
+  }
+  .submit-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,31 @@
+/* src/App.css */
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sayfa geçişlerinde içerik kapsayıcısı */
+.main-content {
+  flex: 1;
+  width: 100%;
+  position: relative;
+}
+
+/* Genel Link düzenlemeleri */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* Butonlarda ortak reset */
+button {
+  font-family: inherit;
+}

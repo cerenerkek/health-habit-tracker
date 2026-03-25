@@ -1,0 +1,53 @@
+/* src/components/habits/ProgressChart.css */
+
+.donut-chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.donut-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.donut-svg {
+  transform: rotate(-90deg); /* Halkanın tepeden başlaması için */
+}
+
+/* Arka plandaki boş halka */
+.donut-bg {
+  fill: none;
+  stroke: var(--primary-bg, #F9F8F7); /* Sayfa zeminiyle uyumlu */
+  /* Alternatif: stroke: #E8D5C4; (Daha belirgin çerçeve istersen) */
+}
+
+/* Dolan halka */
+.donut-progress {
+  fill: none;
+  transition: stroke-dashoffset 0.8s ease-in-out; /* Dolma animasyonu */
+}
+
+/* Ortadaki Yüzde Yazısı */
+.donut-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  fill: var(--accent-color, #D4AF8F); /* Yazı rengi */
+  transform: rotate(90deg); /* SVG döndüğü için yazıyı düzeltiyoruz */
+  transform-origin: center;
+}
+
+/* Altındaki küçük etiket */
+.donut-label {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-light, #5A5550);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
